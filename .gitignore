@@ -1,32 +1,18 @@
-
-
 # Python
+venv/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.sqlite3
+.pytest_cache/
 
-# Virtual environments
-venv/
+# Secrets and local data
 .env
+vulnscan.db
 
-# Logs
-*.log
-
-# Celery/Redis artifacts
-celerybeat-schedule
-*.pid
-
-# React frontend
+# Node / frontend build
 node_modules/
-build/
-dist/
+frontend/dist/
 
-# Reports
-reports/*.pdf
-
-# OS files
+# Editor and OS
+.vscode/
 .DS_Store
 Thumbs.db
-
